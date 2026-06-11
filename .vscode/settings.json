@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/zxing-core-3.5.3.jar",
+        "lib/zxing-javase-3.5.3.jar",
+        "lib/core-3.5.4.jar",
+        "lib/javase-3.5.4.jar",
+        "lib/mysql-connector-j-9.7.0.jar"
+    ]
+}

@@ -1,0 +1,12 @@
+====================================
+      STRUK TIKET & BOARDING PASS     
+====================================
+ID Transaksi : TRX-2-99471
+Waktu Cetak  : 11/06/2026 17:52:09
+------------------------------------
+Tujuan       : Cilegon
+Jumlah Tiket : 1 Kursi
+Total Bayar  : Rp 45000.0
+------------------------------------
+ Harap scan QR Code saat boarding 
+====================================

@@ -1,0 +1,4 @@
+ID_Transaksi,Kode_Tiket,Jumlah_Beli,Total_Bayar,Waktu_Transaksi,Nama_Penumpang
+9,2,2,90000.00,"2026-06-11 17:36:03","Jojo"
+9,2,2,90000.00,"2026-06-11 17:36:03","asa"
+10,2,1,45000.00,"2026-06-11 17:52:09","jojo"
